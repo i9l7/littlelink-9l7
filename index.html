@@ -1,93 +1,117 @@
 <!DOCTYPE html>
 
 <!--
-  To change the theme, change the class on the html tag below to one of:
-  - theme-auto: Automatically switches based on user's system preferences
-  - theme-light: Forces light theme
-  - theme-dark: Forces dark theme
+  لتغيير المظهر عدّل class في وسم html:
+  - theme-auto: يتبع إعداد جهاز الزائر
+  - theme-light: فاتح دائماً
+  - theme-dark: داكن دائماً
 -->
+<html class="theme-auto" lang="ar" dir="rtl">
 
-<html class="theme-auto" lang="en"> <!-- Update`class="theme-auto" with your preference -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9l7 | كل روابطي</title>
+  <meta name="description" content="جميع روابط 9l7 الرسمية: إنستقرام، تيك توك، يوتيوب، والمتجر.">
+  <meta name="author" content="9l7">
+  <link rel="canonical" href="https://9l7.online/">
+  <link rel="icon" type="image/png" href="images/avatar.png">
 
-    <!-- Page Title - Change this to your name/brand (50-60 characters recommended) -->
-    <title>9l7</title>
-    <link rel="icon" type="image/x-icon" href="/images/avatar.png"> <!-- Update this with your own favicon -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="9l7 | كل روابطي">
+  <meta property="og:description" content="جميع روابط 9l7 الرسمية: إنستقرام، تيك توك، يوتيوب، والمتجر.">
+  <meta property="og:url" content="https://9l7.online/">
+  <meta property="og:image" content="https://9l7.online/images/avatar@2x.png">
 
-    <!-- Meta Description - Write a description (150-160 characters recommended) -->
-    <meta name="description" content="9l7 - Social Media Links">
-
-    <!-- Keywords -->
-    <meta name="keywords" content="9l7, social media, links">
-
-    <!-- Canonical URL - Helps prevent duplicate content issues -->
-    <meta rel="canonical" href="https://9l7.online" />
-
-    <!-- Author Information -->
-    <meta name="author" content="9l7">
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/brands.css">
-
-    <!-- LittleLink Extended Stylesheet (Optional) -->
-    <!-- <link rel="stylesheet" href="css/brands-extended.css"> -->
-    <!-- Learn more at https://github.com/sethcottle/littlelink-extended.
-         Remove comments if you've added LittleLink Extended dependencies -->
-
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Noto+Naskh+Arabic:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
 
 <body>
 
-    <div class="container">
-        <div class="column">
-
-            <!--
-              By default, the Avatar is rounded. Use the following:
-              - avatar--rounded: Automatically rounds the image
-              - avatar--soft: Slightly rounds the image
-              - avatar--none: Removes any rounding
-
-              Be sure to replace the src with your own image path and update the alt text
-            -->
-            <img class="avatar avatar--rounded" src="images/avatar.png" srcset="images/avatar@2x.png 2x" alt="LittleLink">
-
-            <!-- Replace with your name or brand -->
-            <h1>
-              <div>9l7</div>
-            </h1>
-
-            <!-- Add a short description about yourself or your brand -->
-            <p dir="rtl">أهلاً وسهلاً! هذه المساحة مخصصة لجميع روابطي الرسمية ومنصات التواصل الاجتماعي الخاصة بي 👇</p>
-
-            <!-- All your buttons go here -->
-            <div class="button-stack" role="navigation">
-
-              <!-- Instagram -->
-              <a class="button button-instagram" href="https://www.instagram.com/9l7.u" target="_blank" rel="noopener" role="button"><img class="icon" aria-hidden="true" src="images/icons/instagram.svg" alt="Instagram Logo">Instagram</a>
-
-              <!-- TikTok -->
-              <a class="button button-tiktok" href="https://www.tiktok.com/@MS4wLjABAAAAd6rXDXZF6dUh_kp-Yns9hz_42s3cAmYqhY3g-t6d9RvRO_0XhnypAmqMlQIipsSp" target="_blank" rel="noopener" role="button"><img class="icon" aria-hidden="true" src="images/icons/tiktok.svg" alt="TikTok Logo">TikTok</a>
-
-              <!-- YouTube Alt -->
-              <a class="button button-yt-alt" href="https://www.youtube.com/@9l7.u" target="_blank" rel="noopener" role="button"><img class="icon" aria-hidden="true" src="images/icons/youtube-alt.svg" alt="YouTube Logo">YouTube</a>
-
-              <!-- Generic Shopping Bag -->
-              <a class="button button-default" href="https://payhip.com/9l7" target="_blank" rel="noopener" role="button"><img class="icon" aria-hidden="true" src="images/icons/generic-shopping-bag.svg" alt="Shopping Bag Icon">Payhip</a>
-
-      </div>
-
-      <!-- Feel free to add your own footer information, including updating `privacy.html` to reflect how your LittleLink fork is set up -->
-      <footer>
-        <span dir="rtl">من شرورة | الربع الخالي ❤️</span>
-      </footer>
-
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="#top" dir="ltr">
+        <img src="images/avatar.png" alt="" width="32" height="32">
+        <span>9l7</span>
+      </a>
+      <nav class="site-header__actions" aria-label="روابط سريعة">
+        <a class="btn btn--outline" href="#links">الروابط</a>
+        <a class="btn btn--solid" href="https://payhip.com/9l7" target="_blank" rel="noopener">المتجر</a>
+      </nav>
     </div>
-  </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero wrap">
+      <img class="hero__avatar" src="images/avatar.png" srcset="images/avatar@2x.png 2x" alt="صورة 9l7" width="128" height="128">
+      <h1>أهلاً وسهلاً، أنا <bdi>9l7</bdi></h1>
+      <p class="lead">هذه المساحة مخصصة لجميع روابطي الرسمية ومنصات التواصل الاجتماعي الخاصة بي</p>
+      <a class="btn btn--solid btn--large" href="#links">تصفّح الروابط</a>
+    </section>
+
+    <section class="band" id="links">
+      <div class="wrap">
+        <h2>كل روابطي في مكان واحد</h2>
+
+        <!-- لإضافة رابط جديد: انسخ عنصر li كاملاً وغيّر الرابط والأيقونة واللون -->
+        <ul class="cards">
+
+          <li>
+            <a class="card card--clay" href="https://www.instagram.com/9l7.u" target="_blank" rel="noopener">
+              <span class="card__art"><span class="card__tile"><span class="icon icon--instagram"></span></span></span>
+              <span class="card__text">
+                <span class="card__title">إنستقرام</span>
+                <span class="card__meta"><bdi>@9l7.u</bdi></span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a class="card card--teal" href="https://www.tiktok.com/@MS4wLjABAAAAd6rXDXZF6dUh_kp-Yns9hz_42s3cAmYqhY3g-t6d9RvRO_0XhnypAmqMlQIipsSp" target="_blank" rel="noopener">
+              <span class="card__art"><span class="card__tile"><span class="icon icon--tiktok"></span></span></span>
+              <span class="card__text">
+                <span class="card__title">تيك توك</span>
+                <span class="card__meta">حسابي في تيك توك</span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a class="card card--olive" href="https://www.youtube.com/@9l7.u" target="_blank" rel="noopener">
+              <span class="card__art"><span class="card__tile"><span class="icon icon--youtube"></span></span></span>
+              <span class="card__text">
+                <span class="card__title">يوتيوب</span>
+                <span class="card__meta"><bdi>@9l7.u</bdi></span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a class="card card--sand" href="https://payhip.com/9l7" target="_blank" rel="noopener">
+              <span class="card__art"><span class="card__tile"><span class="icon icon--store"></span></span></span>
+              <span class="card__text">
+                <span class="card__title">المتجر</span>
+                <span class="card__meta"><bdi>payhip.com/9l7</bdi></span>
+              </span>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap site-footer">
+    <span class="site-footer__name" dir="ltr">9l7</span>
+    <span>من شرورة | الربع الخالي ❤️</span>
+  </footer>
 
 </body>
 
