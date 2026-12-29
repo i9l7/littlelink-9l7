@@ -1,12 +1,5 @@
 <!DOCTYPE html>
-
-<!--
-  لتغيير المظهر عدّل class في وسم html:
-  - theme-auto: يتبع إعداد جهاز الزائر
-  - theme-light: فاتح دائماً
-  - theme-dark: داكن دائماً
--->
-<html class="theme-auto" lang="ar" dir="rtl">
+<html lang="ar" dir="rtl">
 
 <head>
   <meta charset="utf-8">
@@ -15,6 +8,7 @@
   <title>9l7 | كل روابطي</title>
   <meta name="description" content="جميع روابط 9l7 الرسمية: إنستقرام، تيك توك، يوتيوب، والمتجر.">
   <meta name="author" content="9l7">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://9l7.online/">
   <link rel="icon" type="image/png" href="images/avatar.png">
 
@@ -26,91 +20,96 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Noto+Naskh+Arabic:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500&display=swap">
   <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/style.css">
+  <!-- غيّر رقم v بعد كل تعديل على ملف التنسيق عشان يوصل للزوار فوراً -->
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 
 <body>
 
   <header class="site-header">
     <div class="wrap site-header__row">
-      <a class="brand" href="#top" dir="ltr">
-        <img src="images/avatar.png" alt="" width="32" height="32">
-        <span>9l7</span>
-      </a>
-      <nav class="site-header__actions" aria-label="روابط سريعة">
-        <a class="btn btn--outline" href="#links">الروابط</a>
-        <a class="btn btn--solid" href="https://payhip.com/9l7" target="_blank" rel="noopener">المتجر</a>
+      <a class="brand" href="#top" dir="ltr">9l7</a>
+      <nav class="nav" aria-label="أقسام الموقع">
+        <a href="#links">حساباتي</a>
+        <a href="#store">المتجر</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
 
-    <section class="hero wrap">
-      <img class="hero__avatar" src="images/avatar.png" srcset="images/avatar@2x.png 2x" alt="صورة 9l7" width="128" height="128">
-      <h1>أهلاً وسهلاً، أنا <bdi>9l7</bdi></h1>
-      <p class="lead">هذه المساحة مخصصة لجميع روابطي الرسمية ومنصات التواصل الاجتماعي الخاصة بي</p>
-      <a class="btn btn--solid btn--large" href="#links">تصفّح الروابط</a>
+    <section class="hero">
+      <div class="hero__sky" aria-hidden="true"></div>
+      <div class="wrap hero__row">
+        <div class="hero__text">
+          <h1>أهلاً وسهلاً، أنا <bdi>9l7</bdi></h1>
+          <p>هذه المساحة مخصصة لجميع روابطي الرسمية ومنصات التواصل الاجتماعي الخاصة بي</p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#links">تابعني</a>
+            <a class="btn" href="#store">زُر متجري</a>
+          </div>
+        </div>
+        <img class="hero__avatar" src="images/avatar@2x.png" alt="صورة 9l7" width="300" height="300">
+      </div>
     </section>
 
-    <section class="band" id="links">
-      <div class="wrap">
-        <h2>كل روابطي في مكان واحد</h2>
+    <section class="section wrap" id="links">
+      <h2>حساباتي</h2>
 
-        <!-- لإضافة رابط جديد: انسخ عنصر li كاملاً وغيّر الرابط والأيقونة واللون -->
-        <ul class="cards">
+      <!-- لإضافة حساب جديد: انسخ عنصر li كاملاً وغيّر الرابط والأيقونة والاسم -->
+      <ul class="cards">
+        <li>
+          <a class="card" href="https://www.instagram.com/9l7.u" target="_blank" rel="noopener">
+            <span class="chip chip--instagram"><img src="images/icons/instagram.svg" alt=""></span>
+            <span class="card__text">
+              <span class="card__name">إنستقرام</span>
+              <span class="card__meta"><bdi>@9l7.u</bdi></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="https://www.tiktok.com/@MS4wLjABAAAAd6rXDXZF6dUh_kp-Yns9hz_42s3cAmYqhY3g-t6d9RvRO_0XhnypAmqMlQIipsSp" target="_blank" rel="noopener">
+            <span class="chip chip--tiktok"><img src="images/icons/tiktok.svg" alt=""></span>
+            <span class="card__text">
+              <span class="card__name">تيك توك</span>
+              <span class="card__meta">حسابي في تيك توك</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="https://www.youtube.com/@9l7.u" target="_blank" rel="noopener">
+            <span class="chip chip--youtube"><img src="images/icons/youtube-alt.svg" alt=""></span>
+            <span class="card__text">
+              <span class="card__name">يوتيوب</span>
+              <span class="card__meta"><bdi>@9l7.u</bdi></span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-          <li>
-            <a class="card card--clay" href="https://www.instagram.com/9l7.u" target="_blank" rel="noopener">
-              <span class="card__art"><span class="card__tile"><span class="icon icon--instagram"></span></span></span>
-              <span class="card__text">
-                <span class="card__title">إنستقرام</span>
-                <span class="card__meta"><bdi>@9l7.u</bdi></span>
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a class="card card--teal" href="https://www.tiktok.com/@MS4wLjABAAAAd6rXDXZF6dUh_kp-Yns9hz_42s3cAmYqhY3g-t6d9RvRO_0XhnypAmqMlQIipsSp" target="_blank" rel="noopener">
-              <span class="card__art"><span class="card__tile"><span class="icon icon--tiktok"></span></span></span>
-              <span class="card__text">
-                <span class="card__title">تيك توك</span>
-                <span class="card__meta">حسابي في تيك توك</span>
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a class="card card--olive" href="https://www.youtube.com/@9l7.u" target="_blank" rel="noopener">
-              <span class="card__art"><span class="card__tile"><span class="icon icon--youtube"></span></span></span>
-              <span class="card__text">
-                <span class="card__title">يوتيوب</span>
-                <span class="card__meta"><bdi>@9l7.u</bdi></span>
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a class="card card--sand" href="https://payhip.com/9l7" target="_blank" rel="noopener">
-              <span class="card__art"><span class="card__tile"><span class="icon icon--store"></span></span></span>
-              <span class="card__text">
-                <span class="card__title">المتجر</span>
-                <span class="card__meta"><bdi>payhip.com/9l7</bdi></span>
-              </span>
-            </a>
-          </li>
-
-        </ul>
+    <section class="section wrap" id="store">
+      <div class="store">
+        <div>
+          <h2>متجري</h2>
+          <p>تلقاه على Payhip</p>
+        </div>
+        <a class="btn btn--solid" href="https://payhip.com/9l7" target="_blank" rel="noopener">
+          <img src="images/icons/generic-shopping-bag.svg" alt="" width="18" height="18">
+          ادخل المتجر
+        </a>
       </div>
     </section>
 
   </main>
 
-  <footer class="wrap site-footer">
-    <span class="site-footer__name" dir="ltr">9l7</span>
-    <span>من شرورة | الربع الخالي ❤️</span>
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <span dir="ltr">9l7</span>
+      <span>من شرورة | الربع الخالي ❤️</span>
+    </div>
   </footer>
 
 </body>
